@@ -100,6 +100,7 @@ and send it to us on WhatsApp. That log is the fastest route to an answer.
 | | |
 |---|---|
 | **Android** | [pxn-shield-android][android] |
+| **Linux** | [pxn-shield-linux][linux] |
 | **Windows** | you are here |
 
 ---
@@ -121,4 +122,5 @@ This repository is the download channel. The source is private.
 [site]: https://www.pxnstores.lk
 [whatsapp]: https://wa.me/94761546544
 [android]: https://github.com/NightRiderr77/pxn-shield-android
+[linux]: https://github.com/NightRiderr77/pxn-shield-linux
 [webview2]: https://go.microsoft.com/fwlink/p/?LinkId=2124703
